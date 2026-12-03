@@ -1,6 +1,8 @@
 {
     "name": "pxt-adafruit-seesaw-gamepad",
-    "description": "",
+    "version": "0.1.0",
+    "description": "Adafruit Seesaw Gamepad STEMMA QT (5743) extension for micro:bit V2",
+    "license": "MIT",
     "dependencies": {
         "core": "*",
         "radio": "*",
@@ -10,11 +12,12 @@
         "main.blocks",
         "main.ts",
         "README.md",
-        "main.py"
+        "gamepad.ts"
     ],
     "testFiles": [
         "test.ts"
     ],
+    "public": true,
     "targetVersions": {
         "target": "9.0.12",
         "targetId": "microbit"
